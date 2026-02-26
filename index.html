@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AsilMarket</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header {
+    background: linear-gradient(90deg, purple, blue, green);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#cart-count {
+    background: white;
+    color: purple;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 14px;
+    margin-left: 8px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: white;
+    padding: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Asosiy tugma (Savatga qo‘shish) */
+button:not(.remove) {
+    background: purple;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:not(.remove):hover {
+    background: blue;
+}
+
+/* O'chirish tugmasi */
+button.remove {
+    background: red;
+    margin-left: 5px;
+    padding: 10px 12px;
+    border-radius: 50%;
+    color: white;
+}
+
+button.remove:hover {
+    background: darkred;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    AsilMarket 🛒 <span id="cart-count">0</span> | 💰 <span id="total-price">0</span> so'm
+</header>
+
+<nav>
+    <a href="#">Kiyim</a>
+    <a href="#">Telefon Aksessuar</a>
+    <a href="#">Gaming</a>
+    <a href="#">Uy uchun</a>
+</nav>
+
+<div class="products">
+
+<div class="card">
+    <img src="https://via.placeholder.com/200" alt="">
+    <h3>Mahsulot 1</h3>
+    <p class="price">150 000 so'm</p>
+    <button data-price="150000">Savatga qo‘shish</button>
+    <button class="remove" data-price="150000">❌</button>
+</div>
+
+<div class="card">
+    <img src="https://via.placeholder.com/200" alt="">
+    <h3>Mahsulot 2</h3>
+    <p class="price">220 000 so'm</p>
+    <button data-price="220000">Savatga qo‘shish</button>
+</div>
+
+<div class="card">
+    <img src="https://via.placeholder.com/200" alt="">
+    <h3>Mahsulot 3</h3>
+    <p class="price">90 000 so'm</p>
+    <button data-price="90000">Savatga qo‘shish</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 AsilMarket | Barcha huquqlar himoyalangan
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
